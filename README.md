@@ -26,8 +26,11 @@ Two ESP32 boards with **no wire between them**. Both connect over WiFi to the Hi
  
 - **ESP A** watches the water upstream and saves power by sleeping.
 - **ESP B** sits at the floodgate, is always on, and acts on the warning.
- 
-![image](https://hackmd.io/_uploads/rkvD3k2g7x.png)
+
+ <img width="782" height="458" alt="Screenshot 2026-12-13 231522" src="https://github.com/user-attachments/assets/e555ba07-9eaa-4470-9723-0190fdbca9d7" />
+<img width="681" height="738" alt="Screenshot 2026-12-13 165254" src="https://github.com/user-attachments/assets/08dc2286-5e64-4400-855e-6afb0279116f" />
+
+
 
 
  
@@ -141,7 +144,8 @@ If no status arrives from ESP A for 90 s, ESP B ignores it and uses only its own
 - **Monitoring:** water-level gauges, danger level, node state (active or sleeping), gate position, buzzer and float status, history chart, pop-up alerts.
 - **Controls:** ESP A Auto / Wake up / Sleep. ESP B Auto gate / Gate ACTIVE / Gate REST / Silence buzzer.
  
-![image](https://hackmd.io/_uploads/H1r8pE2xme.png)
+<img width="481" height="336" alt="Screenshot 2026-12-13 224409" src="https://github.com/user-attachments/assets/4b8b7ccb-5bb3-4cc1-adb0-6cf3ba232125" />
+
 
 ### 2.4 How to run
  
@@ -158,7 +162,6 @@ IOT05-Flood-Early-Warning-System-EWS-/
 ├── ESP_A_WaterDetection/   platformio.ini, src/main.cpp
 ├── ESP_B_Floodgate/        platformio.ini, src/main.cpp
 ├── node-red/               ==add the exported flow==
-├── docs/photos/            ==add circuit photos==
 └── README.md
 ```
 
@@ -185,8 +188,8 @@ The water level was changed by moving a target in front of each HC-SR04 and by l
  
 ### 3.2 Result
  
+<img width="580" height="320" alt="Screenshot 2026-12-13 231711" src="https://github.com/user-attachments/assets/c86438ff-d971-4693-b3f0-f0dd5a438a40" />
 
- ![image](https://hackmd.io/_uploads/SyByokhxXg.png)
 
 
  
